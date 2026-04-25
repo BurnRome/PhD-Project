@@ -1,0 +1,14 @@
+# Local archive and context material
+archive/
+context/
+*ARCHIVED*/
+*Archived*/
+*archived*/
+
+# Generated files
+__pycache__/
+*.py[cod]
+outputs/
+
+# macOS
+.DS_Store
